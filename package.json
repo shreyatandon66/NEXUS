@@ -1,0 +1,11 @@
+{
+  "name": "nexus-site-workspace",
+  "private": true,
+  "scripts": {
+    "postinstall": "npm --prefix nexus-site install",
+    "dev": "npm --prefix nexus-site run dev",
+    "build": "npm --prefix nexus-site run build",
+    "lint": "npm --prefix nexus-site run lint",
+    "test": "npm --prefix nexus-site test"
+  }
+}
